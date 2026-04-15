@@ -1,0 +1,5 @@
+Input: username, password, confirmPassword từ form đăng ký.
+Output: Nếu password và confirmPassword giống nhau sẽ hợp lệ còn khác nhau thì báo lỗi.
+Giải pháp 1: Viết if-else so sánh 2 trường ngay trong Controller.
+Giải pháp 2: Tạo annotation check ở cấp class , validator sẽ tự kiểm tra 2 trường trong DTO.
+

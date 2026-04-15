@@ -1,0 +1,8 @@
+
+Controller  if-else	        Annotation class-level
+Gõ code	    Nhanh, ít file	Tốn công tạo file mới
+Tái dùng	Khó tái sử dụng	Tái dùng cực dễ
+Clean code	Không tách biệt	Tách biệt, rõ ràng
+
+
+Dùng Annotation class-level
